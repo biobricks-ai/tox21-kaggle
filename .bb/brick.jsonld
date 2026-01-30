@@ -1,0 +1,24 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/csvw",
+    {
+      "schema": "https://schema.org/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "prov": "http://www.w3.org/ns/prov#"
+    }
+  ],
+  "@type": "schema:Dataset",
+  "schema:name": "tox21-kaggle",
+  "schema:description": "The Tox21 data set comprises 12,060 training samples and 647 test samples representing chemical compounds with activity in 12 biochemical assays. The Tox21 program is a collaboration between the NIH, EPA, and FDA to develop better toxicity assessment methods. This dataset contains qualitative toxicity measurements for 12 biological targets, including nuclear receptors and stress response pathways.",
+  "schema:keywords": ["toxicology", "chemistry", "drug discovery", "bioassay", "Tox21"],
+  "dcterms:license": "http://creativecommons.org/licenses/publicdomain/",
+  "schema:dateCreated": "2026-01-29",
+  "schema:version": "1.0.0",
+  "schema:creator": {"@type": "schema:Organization", "schema:name": "BioBricks.ai"},
+  "dcat:distribution": [{
+    "@type": "dcat:Distribution",
+    "dcat:downloadURL": "brick/data.parquet",
+    "dcat:mediaType": "application/x-parquet"
+  }]
+}

@@ -1,0 +1,117 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "tables": [{
+    "url": "brick/data.parquet",
+    "tableSchema": {
+      "columns": [
+        {
+          "name": "smiles",
+          "titles": "SMILES",
+          "dc:description": "Simplified Molecular Input Line Entry System string",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000018",
+          "required": true
+        },
+        {
+          "name": "nr_ar",
+          "titles": "Androgen Receptor",
+          "dc:description": "Androgen Receptor Activity (0=inactive, 1=active)",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0000070"
+        },
+        {
+          "name": "nr_ar_lbd",
+          "titles": "Androgen Receptor LBD",
+          "dc:description": "Androgen Receptor Ligand Binding Domain Activity",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0000070"
+        },
+        {
+          "name": "nr_ahr",
+          "titles": "Aryl Hydrocarbon Receptor",
+          "dc:description": "Aryl Hydrocarbon Receptor Activity",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0000070"
+        },
+        {
+          "name": "nr_aromatase",
+          "titles": "Aromatase",
+          "dc:description": "Aromatase Activity",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0000070"
+        },
+        {
+          "name": "nr_er",
+          "titles": "Estrogen Receptor",
+          "dc:description": "Estrogen Receptor Activity",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0000070"
+        },
+        {
+          "name": "nr_er_lbd",
+          "titles": "Estrogen Receptor LBD",
+          "dc:description": "Estrogen Receptor Ligand Binding Domain Activity",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0000070"
+        },
+        {
+          "name": "nr_ppar_gamma",
+          "titles": "PPAR Gamma",
+          "dc:description": "Peroxisome Proliferator-Activated Receptor Gamma Activity",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0000070"
+        },
+        {
+          "name": "sr_are",
+          "titles": "Antioxidant Response Element",
+          "dc:description": "Antioxidant Response Element Activity",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0000070"
+        },
+        {
+          "name": "sr_atad5",
+          "titles": "ATAD5",
+          "dc:description": "ATAD5 Genotoxicity",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0000070"
+        },
+        {
+          "name": "sr_hse",
+          "titles": "Heat Shock Response",
+          "dc:description": "Heat Shock Response Activity",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0000070"
+        },
+        {
+          "name": "sr_mmp",
+          "titles": "Mitochondrial Membrane Potential",
+          "dc:description": "Mitochondrial Membrane Potential Disruption",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0000070"
+        },
+        {
+          "name": "sr_p53",
+          "titles": "p53",
+          "dc:description": "p53 Activity",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0000070"
+        },
+        {
+          "name": "mol_id",
+          "titles": "Molecule ID",
+          "dc:description": "Identifier for the molecule",
+          "datatype": "string"
+        },
+        {
+          "name": "source_file",
+          "titles": "Source File",
+          "dc:description": "Original file name",
+          "datatype": "string"
+        }
+      ],
+      "primaryKey": "mol_id",
+      "aboutUrl": "http://example.org/compound/{mol_id}"
+    }
+  }],
+  "dc:conformsTo": "http://www.w3.org/ns/csvw"
+}
